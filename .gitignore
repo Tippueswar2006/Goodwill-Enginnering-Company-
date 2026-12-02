@@ -1,0 +1,17 @@
+# Blender backup files
+*.blend1
+*.blend2
+
+# AI tool configs and artifacts
+.claude/
+.gemini/
+.cursor/
+.agent/
+.antigravity/
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
